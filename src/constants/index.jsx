@@ -78,13 +78,13 @@ export const navbarLinks = [
         links: [{ label: "Testimonial Video", icon: FileVideo2, path: "/video_testimonials_upload" }],
     },
     {
-       title: "Testimonials Text",
-        links:[
-            { label: "Create Testimonial", icon: PencilLine, path: "/create_testimonial" },
-            { label: "Testimonials List", icon: LayoutList, path: "/testimonials_list" },
-        ]
+        title: "Testimonials Text",
+        links: [
+            { label: "Text Testimonial List", icon: FileText, path: "/text_testimonial" },
+            { label: "Verified Testimonials List", icon: CheckCircle2, path: "/verified_testimonials_list" },
+        ],
     },
-    
+
     {
         title: "Blog",
         links: [
