@@ -15,6 +15,7 @@ import {
     Building2,
     Megaphone,
     MailCheck,
+    CheckCircle2
 } from "lucide-react";
 
 import ProfileImage from "@/assets/profile-image.jpg";
