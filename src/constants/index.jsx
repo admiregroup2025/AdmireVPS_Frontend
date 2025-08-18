@@ -1,19 +1,26 @@
 import {
-    UserPlus, LayoutList, CirclePlus, FileVideo2, FileText,
-    CreditCard, Ban, Images, MapPin, PencilLine, LayoutDashboard,
+    UserPlus,
+    LayoutList,
+    CirclePlus,
+    FileVideo2,
+    FileText,
+    CreditCard,
+    Ban,
+    Images,
+    MapPin,
+    PencilLine,
+    LayoutDashboard,
     Route,
     Contact,
     Building2,
     Megaphone,
-    MailCheck
+    MailCheck,
 } from "lucide-react";
 
 import ProfileImage from "@/assets/profile-image.jpg";
 import ProductImage from "@/assets/product-image.jpg";
 
 // src/constants/index.js (or wherever your navbarLinks is)
-
-
 
 export const navbarLinks = [
     {
@@ -29,14 +36,23 @@ export const navbarLinks = [
         ],
     },
     {
-        title: "Leads",
+        title: "Destinations",
         links: [
-            
-            { label: "Plan Journey List", icon: Route, path: "/plan_journey_list" },
-            { label: "Contacts List", icon: Contact, path: "/contact_list" },
-            { label:"Suggestions", icon: Megaphone, path: "/suggestions" },
-            { label:"Subscribe", icon: MailCheck, path: "/subscribe" },
+            { label: "Create Destination", icon: MapPin, path: "/create_destination" },
+            { label: "Create City", icon: Building2, path: "/create_city" },
+            // { label: "Destination List", icon: LayoutList, path: "/destination_list" },
         ],
+    },
+    {
+        title: "Image Gallery",
+        links: [
+            { label: "Image Gallery", icon: Images, path: "/image_gallery" },
+            { label: "View Image Gallery", icon: Images, path: "/view_image_gallery" },
+        ],
+    },
+    {
+        title: "Hero Video",
+        links: [{ label: "Hero Video", icon: FileVideo2, path: "/hero_video" }],
     },
     {
         title: "Itineraries",
@@ -45,29 +61,35 @@ export const navbarLinks = [
             { label: "Itinerary List", icon: LayoutList, path: "/itinerary_list" },
         ],
     },
+    //Resorts Section
     {
-        title: "Images Handling",
+        title: "Resorts",
         links: [
-            { label: "Customer Gallery", icon: Images, path: "/customer_gallery" },
-            { label: "Image Gallery", icon: Images, path: "/image_gallery" },
-            { label: "View Image Gallery", icon: Images, path: "/view_image_gallery" },
-
+            { label: "Create Resort", icon: CirclePlus, path: "/create_resort" },
+            { label: "Resorts List", icon: LayoutList, path: "/resorts_list" },
         ],
     },
     {
-        title: "Destinations",
-        links: [
-            { label: "Create Destination", icon: MapPin, path: "/create_destination" },
-            { label: "Create City", icon: Building2, path: "/create_city" },
-            // { label: "Destination List", icon: LayoutList, path: "/destination_list" },
-
-        ],
+        title: "Customer Gallery",
+        links: [{ label: "Customer Gallery", icon: Images, path: "/customer_gallery" }],
     },
     {
-        title: "Video Section",
+        title: "Testimonials Videos",
+        links: [{ label: "Testimonial Video", icon: FileVideo2, path: "/video_testimonials_upload" }],
+    },
+    {
+       title: "Testimonials Text",
+        links:[
+            { label: "Create Testimonial", icon: PencilLine, path: "/create_testimonial" },
+            { label: "Testimonials List", icon: LayoutList, path: "/testimonials_list" },
+        ]
+    },
+    
+    {
+        title: "Blog",
         links: [
-            { label: "Hero Video", icon: FileVideo2, path: "/hero_video" },
-            { label: "Testimonial Video", icon: FileVideo2, path: "/video_testimonials_upload" },
+            { label: "Create Blog", icon: PencilLine, path: "/create_blog" },
+            { label: "Blogs List", icon: LayoutList, path: "/blogs_list" },
         ],
     },
     {
@@ -79,14 +101,17 @@ export const navbarLinks = [
         ],
     },
 
-
     {
-        title: "Blog",
+        title: "Leads",
         links: [
-            { label: "Create Blog", icon: PencilLine, path: "/create_blog" },
-            { label: "Blogs List", icon: LayoutList, path: "/blogs_list" },
+            { label: "Plan Journey List", icon: Route, path: "/plan_journey_list" },
+            { label: "Contacts List", icon: Contact, path: "/contact_list" },
+            { label: "Suggestions", icon: Megaphone, path: "/suggestions" },
+            { label: "Subscribe", icon: MailCheck, path: "/subscribe" },
         ],
     },
+    // Privacy Policy Section
+    // About Us Section
 ];
 
 export const overviewData = [
