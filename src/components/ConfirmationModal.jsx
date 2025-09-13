@@ -12,6 +12,8 @@ const ConfirmationModal = ({
   if (!isOpen) return null;
 
   return (
+    <>
+    <h1 className="bg-red-600">Nawlesh Nand</h1>
     <div
       className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 backdrop-blur-sm"
       aria-labelledby="modal-title"
@@ -64,6 +66,7 @@ const ConfirmationModal = ({
         </button>
       </div>
     </div>
+    </>
   );
 };
 
